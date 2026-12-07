@@ -1,4 +1,4 @@
-
+![Manashi Das AI Developer Banner](./Manashi%20Das%20AI%20Developer%20Banner.png)
 👋 Hi there!
 
 I'm Manashi Das 🎓, a B.Tech Computer Science Engineering student specializing in Artificial Intelligence and Machine Learning (AIML).
