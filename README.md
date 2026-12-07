@@ -1,16 +1,40 @@
-## Hi there 👋
 
-<!--
-**manashi-das-dev/manashi-das-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+👋 Hi there!
 
-Here are some ideas to get you started:
+I'm Manashi Das 🎓, a B.Tech Computer Science Engineering student specializing in Artificial Intelligence and Machine Learning (AIML).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌟 About Me
+
+- 🌱 Currently learning Python, C, and Data Structures & Algorithms.
+- 🤖 Passionate about Artificial Intelligence and Machine Learning.
+- 💻 Exploring Data Science and Software Development.
+- 🚀 Building projects and improving my coding skills.
+
+🛠️ Tech Stack
+
+- 🐍 Python
+- 💡 C Programming
+- 🗄️ MySQL
+- 🌐 Git & GitHub
+
+🎯 My Goals
+
+- 🧠 Become an AI/ML Specialist.
+- 🏗️ Build real-world projects.
+- 🤝 Contribute to Open-Source Projects.
+- 📚 Learn new technologies every day.
+
+📫 Connect With Me
+
+- 💼 GitHub: "@manashi-das-dev" (https://github.com/manashi-das-dev)
+- 📧 Email: "manshidas79@gmail.com" (mailto:manshidas79@gmail.com)
+
+<p align="left">
+  <a href="mailto:manshidas79@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact%20Me-8B5CF6?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>---
+
+✨ "Learning, Coding, and Growing Every Day!" ✨
+
+⭐ Thanks for visiting my profile! 😊
