@@ -38,3 +38,6 @@ I'm Manashi Das 🎓, a B.Tech Computer Science Engineering student specializing
 ✨ "Learning, Coding, and Growing Every Day!" ✨
 
 ⭐ Thanks for visiting my profile! 😊
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=manashi-das-dev&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=manashi-das-dev&layout=compact&theme=tokyonight)
